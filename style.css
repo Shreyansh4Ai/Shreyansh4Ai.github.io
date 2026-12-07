@@ -1,0 +1,79 @@
+/* Minimal two-column academic homepage */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:50px;background:#f5ebdd;color:#4a3b2e;
+  background-image:radial-gradient(circle at 15% 0%,#fbf3e8 0,transparent 55%),radial-gradient(circle at 100% 100%,#efdcc6 0,transparent 50%);background-attachment:fixed;
+  font:17px/1.55 "Times New Roman",Times,serif;font-weight:400}
+h1,h2,h3,h4,h5,h6{color:#2e2117;font-family:"Times New Roman",Times,serif;margin:0 0 20px;line-height:1.1}
+h1{font-size:32px}h2{font-size:26px;margin-top:6px}h3{font-size:20px}h4{font-size:18px}
+p,ul,ol,table,dl{margin:0 0 20px}
+a{color:#a5482a;text-decoration:none}
+a:hover,a:focus{color:#7a3019;text-decoration:underline}
+strong{color:#2e2117;font-weight:700}
+code,.mono{font-family:"Times New Roman",Times,serif;font-size:inherit;color:#2e2117}
+hr{border:0;background:#dcc8ae;height:1px;margin:0 0 20px}
+
+.wrapper{width:860px;margin:0 auto}
+header{width:270px;float:left;position:fixed;-webkit-font-smoothing:subpixel-antialiased}
+header h1 a{color:#8c3a1f}
+header h1 a:hover{color:#6e2c16;text-decoration:none}
+header img.dp{display:block;width:230px;height:300px;object-fit:cover;object-position:50% 20%;margin:0 0 18px;border-radius:4px;border:6px solid #fffaf2;box-shadow:0 6px 18px rgba(90,55,25,.18)}
+header p{margin:0 0 14px;max-width:240px;font-size:15.5px;line-height:1.45}
+header .view a{font-size:15.5px}
+header small{font-size:11px}
+section{width:500px;float:right;padding-bottom:50px}
+footer{width:270px;float:left;position:fixed;bottom:50px;-webkit-font-smoothing:subpixel-antialiased}
+footer p{font-size:13px;margin:0;color:#8a7461}
+
+/* tab row */
+table.tabs{width:100%;border-collapse:collapse;margin-bottom:26px}
+table.tabs td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid #dcc8ae;width:25%;font-size:18px}
+table.tabs td a{font-weight:bold}
+table.tabs td a.active{color:#2e2117;border-bottom:2px solid #a5482a;padding-bottom:5px}
+
+/* badges */
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
+.badge{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:3px;color:#fff!important;
+  font:700 12px/1 "Times New Roman",Times,serif;letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap;box-shadow:0 2px 6px rgba(90,55,25,.15)}
+.badge:hover{filter:brightness(1.08);font-weight:700}
+.badge svg{width:13px;height:13px;fill:#fff;flex:none}
+.b-mail{background:#b5532c}.b-gh{background:#3a2a20}.b-li{background:#4f6d7a}.b-cv-l{background:#6b5444;border-radius:3px 0 0 3px}.b-cv-r{background:#a5482a;border-radius:0 3px 3px 0}
+.cv{display:inline-flex}
+
+/* lists in the bold-mono style */
+ul.mono-list{padding-left:22px}
+ul.mono-list li{margin-bottom:10px}
+ul.mono-list li strong{font-weight:700}
+ul.mono-list code{color:#2e2117;font-weight:700;line-height:1.5}
+
+.entry{margin:0 0 26px}
+.entry h3{margin:0 0 4px;font-size:20px}
+.entry .meta{font-size:15.5px;color:#8a7461;font-style:italic;margin:0 0 8px}
+.entry ul{padding-left:20px;margin:0}
+.entry li{margin-bottom:6px}
+.tags{margin-top:8px;font-size:14px}
+.tags code{background:#fbf3e8;border:1px solid #dcc8ae;border-radius:3px;padding:1px 7px;font-size:14px;color:#6b4a33;margin-right:3px;display:inline-block;margin-bottom:4px}
+
+table.news{width:100%;border-collapse:collapse}
+table.news td{padding:9px 12px 9px 0;border-bottom:1px solid #dcc8ae;vertical-align:top}
+table.news td:first-child{white-space:nowrap;font-weight:700;color:#8c3a1f;width:100px}
+
+@media print, screen and (max-width:960px){
+  div.wrapper{width:auto;margin:0}
+  header,section,footer{float:none;position:static;width:auto}
+  header{padding-right:320px}
+  section{border:1px solid #dcc8ae;border-width:1px 0;padding:20px 0;margin:0 0 20px}
+  header a small{display:inline}
+}
+@media print, screen and (max-width:720px){
+  body{word-wrap:break-word}
+  header{padding:0}
+  header img.dp{width:180px;height:235px}
+  header p.view{position:static}
+  pre,code{word-wrap:normal}
+}
+@media print, screen and (max-width:480px){
+  body{padding:15px}
+  table.tabs td{padding-right:4px;font-size:13px}
+  footer{width:auto}
+}
